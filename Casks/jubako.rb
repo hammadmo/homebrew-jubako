@@ -1,6 +1,6 @@
 cask "jubako" do
-  version "3.4.6"
-  sha256 "266d4241a933b7221bce4e5fcc9b12a5535b0c3abddf58dd86241dec3ba99c65"
+  version "3.4.6.1"
+  sha256 "3e55bd91e20f33eb2d2a3279cae743702890fb791d7d941c0d9eb81a7b1c3602"
 
   url "https://github.com/hammadmo/homebrew-jubako/releases/download/v#{version}/Jubako-#{version}.zip"
   name "Jubako"
